@@ -29,7 +29,9 @@
   .hero{background:linear-gradient(160deg,var(--green) 0%,var(--green-deep) 100%);color:var(--cream-2);padding:60px 0 68px;position:relative;overflow:hidden;}
   .hero::after{content:"";position:absolute;inset-inline-end:-120px;top:-140px;width:420px;height:420px;border-radius:50%;border:1px solid rgba(215,189,131,.25);}
   .kicker{display:inline-block;color:var(--gold);font-weight:600;font-size:13.5px;padding-bottom:10px;border-bottom:2px solid var(--gold-deep);margin-bottom:20px;}
-  .hero h1{margin:0 0 16px;font-size:clamp(26px,4.2vw,40px);font-weight:700;max-width:20ch;line-height:1.35;}
+  .hero-logo{display:inline-block;margin-bottom:22px;line-height:0}.hero-logo img{width:72px;height:72px;object-fit:contain;background:#fff;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.28)}
+@media(max-width:820px){.hero-logo img{width:60px;height:60px}}
+.hero h1{margin:0 0 16px;font-size:clamp(26px,4.2vw,40px);font-weight:700;max-width:20ch;line-height:1.35;}
   .hero p{margin:0;max-width:64ch;color:rgba(247,245,239,.86);font-size:16px;}
   .hero-stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:32px;}
   .hero-stats div{min-width:100px;}
@@ -179,6 +181,7 @@
 
 <header class="hero">
   <div class="wrap">
+    <a class="hero-logo" href="/" aria-label="بروفيشنال بلس - الرئيسية"><img src="/assets/logo.png" alt="بروفيشنال بلس" width="72" height="72"></a>
     <p class="kicker">وحدة الحلول التمويلية</p>
     <h1>دليل جهات التمويل الأجنبي والدولي</h1>
     <p>مجموعة من البنوك الخليجية والدولية ومؤسسات التمويل والتنمية التي يمكن دراسة ملاءمتها لمشروعك. ابحث أو صفِّ القائمة، ثم افتح ملف أي جهة لمعرفة تفاصيلها.</p>
