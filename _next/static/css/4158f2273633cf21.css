@@ -15,3 +15,7 @@
 .modal .field{color:var(--green);font-size:15px}
 .modal .field input,.modal .field select,.modal .field textarea{color:#1A1A19}
 .modal .note{color:#48625B}
+
+html,body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea,select,[contenteditable="true"]{-webkit-user-select:text;user-select:text}
+img{-webkit-user-drag:none}

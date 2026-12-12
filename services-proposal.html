@@ -46,6 +46,8 @@
       box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
     }
 
+    .site-logo{line-height:0}.site-logo img{width:64px;height:64px;object-fit:contain;background:#fff;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.28)}
+    @media(max-width:820px){.site-logo img{width:52px;height:52px}}
     .nav-container {
       max-width: 1150px;
       margin: 0 auto;
@@ -575,6 +577,7 @@
         <a href="#consult">احجز استشارة</a>
         <a href="javascript:void(0)" class="nav-cta" onclick="openProposalModal('feasibility')">مولّد العروض الفنية</a>
       </nav>
+      <a class="site-logo" href="/" aria-label="بروفيشنال بلس - الرئيسية"><img src="/assets/logo.png" alt="بروفيشنال بلس" width="64" height="64"></a>
     </div>
   </header>
 
@@ -1011,5 +1014,6 @@
 
     renderServices();
   </script>
+<script src="/protect.js"></script>
 </body>
 </html>
