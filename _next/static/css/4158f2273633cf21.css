@@ -10,3 +10,8 @@
 
 .footer .wrap>div{min-width:0;overflow-wrap:anywhere}
 .footer a[href^="tel:"],.footer a[href^="mailto:"]{color:inherit;text-decoration:underline;text-underline-offset:3px}
+
+.modal{color:#1A1A19}
+.modal .field{color:var(--green);font-size:15px}
+.modal .field input,.modal .field select,.modal .field textarea{color:#1A1A19}
+.modal .note{color:#48625B}
